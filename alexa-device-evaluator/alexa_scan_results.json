@@ -1,0 +1,9 @@
+{
+  "scan_time": "2026-04-26T03:09:12.720117+00:00",
+  "local_ip": "192.0.2.2",
+  "subnet": "192.0.2.0/24",
+  "alexa_devices": [],
+  "ssdp_responses": [],
+  "mdns_responses": [],
+  "errors": []
+}
